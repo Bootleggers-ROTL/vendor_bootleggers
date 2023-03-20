@@ -244,6 +244,10 @@ PRODUCT_ARTIFACT_PATH_REQUIREMENT_ALLOWED_LIST += \
 endif
 endif
 
+# ShishufiedWalls
+PRODUCT_PACKAGES += \
+    ShishufiedWalls
+
 # SystemUI
 PRODUCT_DEXPREOPT_SPEED_APPS += \
     CarSystemUI \
