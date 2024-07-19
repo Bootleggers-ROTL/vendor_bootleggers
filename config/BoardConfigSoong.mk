@@ -32,6 +32,10 @@ ifneq ($(TARGET_BOOTANIMATION),)
 $(call soong_config_set,bootleggers_bootanimation,prebuilt_file,$(TARGET_BOOTANIMATION))
 endif
 
+# Spoof first api level to 32
+SPOOF_FIRST_API_LEVEL_32 ?= false
+$(call soong_config_set,bootleggersGlobalVars,spoof_first_api_level_32,$(SPOOF_FIRST_API_LEVEL_32))
+
 # Charger
 bootleggers_charger_density := mdpi
 ifneq (,$(TARGET_SCREEN_DENSITY))
