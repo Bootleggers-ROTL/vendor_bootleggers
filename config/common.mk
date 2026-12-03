@@ -275,6 +275,11 @@ PRODUCT_PACKAGES += \
     NetworkStackOverlay \
     PermissionControllerOverlay
 
+# Themes
+PRODUCT_PACKAGES += \
+    ShishufiedThemesStub \
+    UIStyleBlackThemeAndroid
+
 # Translations
 CUSTOM_LOCALES += \
     ast_ES \
