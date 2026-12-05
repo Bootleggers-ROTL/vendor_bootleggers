@@ -2,6 +2,9 @@
 # Bootleggers Audio Files
 #
 
+# Audio files
+$(call inherit-product, vendor/bootleggers/audio/audio.mk)
+
 ALARM_PATH := vendor/bootleggers/prebuilt/common/media/audio/alarms
 NOTIFICATION_PATH := vendor/bootleggers/prebuilt/common/media/audio/notifications
 RINGTONE_PATH := vendor/bootleggers/prebuilt/common/media/audio/ringtones

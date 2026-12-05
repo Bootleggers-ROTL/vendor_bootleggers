@@ -5,9 +5,6 @@ $(call inherit-product, vendor/bootleggers/config/common.mk)
 $(call inherit-product-if-exists, frameworks/base/data/sounds/AudioPackage14.mk)
 include vendor/bootleggers/config/aosp_audio.mk
 
-# Include Bootleggers audio files
-include vendor/bootleggers/config/bootleggers_audio.mk
-
 # Default notification/alarm sounds
 PRODUCT_PRODUCT_PROPERTIES += \
     ro.config.notification_sound=Argon.ogg \
@@ -16,10 +13,6 @@ PRODUCT_PRODUCT_PROPERTIES += \
 # Apps
 PRODUCT_PACKAGES += \
     AvatarPicker \
-    Backgrounds \
-    Canvas \
-    Glimpse \
-    LatinIME
 
 ifeq ($(PRODUCT_TYPE), go)
 PRODUCT_PACKAGES += \
@@ -81,5 +74,4 @@ PRODUCT_ARTIFACT_PATH_REQUIREMENT_ALLOWED_LIST += \
 # Themes
 PRODUCT_PACKAGES += \
     UIStyleBlackThemeAndroid \
-    ThemePicker \
     ThemesStub
