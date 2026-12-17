@@ -29,11 +29,6 @@ PRODUCT_PACKAGES += \
     unrar \
     zstd
 
-# Fonts
-PRODUCT_PACKAGES += \
-    fonts_customization.xml \
-    FontGoogleSansFlexOverlay
-
 # Include Bootleggers LatinIME dictionaries
 PRODUCT_PACKAGE_OVERLAYS += vendor/bootleggers/overlay/dictionaries
 PRODUCT_ENFORCE_RRO_EXCLUDED_OVERLAYS += vendor/bootleggers/overlay/dictionaries
